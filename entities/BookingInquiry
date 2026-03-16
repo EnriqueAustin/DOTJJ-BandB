@@ -1,0 +1,62 @@
+{
+  "name": "BookingInquiry",
+  "type": "object",
+  "properties": {
+    "guest_name": {
+      "type": "string",
+      "description": "Full name of the guest"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "check_in": {
+      "type": "string",
+      "format": "date",
+      "description": "Check-in date"
+    },
+    "check_out": {
+      "type": "string",
+      "format": "date",
+      "description": "Check-out date"
+    },
+    "guests": {
+      "type": "number",
+      "description": "Number of guests"
+    },
+    "room_preference": {
+      "type": "string",
+      "enum": [
+        "double_room",
+        "single_room",
+        "no_preference"
+      ],
+      "description": "Preferred room type"
+    },
+    "message": {
+      "type": "string",
+      "description": "Special requests or message"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "contacted",
+        "confirmed",
+        "cancelled"
+      ],
+      "default": "new",
+      "description": "Inquiry status"
+    }
+  },
+  "required": [
+    "guest_name",
+    "email",
+    "check_in",
+    "check_out"
+  ]
+}
